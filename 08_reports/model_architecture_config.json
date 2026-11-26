@@ -1,0 +1,22 @@
+{
+    "audio_input": [
+        1,
+        64,
+        431
+    ],
+    "tapping_input": [
+        3,
+        2000
+    ],
+    "transformer_layers": 2,
+    "transformer_dimension": 64,
+    "transformer_heads": 4,
+    "models": [
+        "audio_cnn",
+        "tapping_cnn",
+        "multimodal_cnn",
+        "audio_transformer",
+        "tapping_transformer",
+        "multimodal_transformer"
+    ]
+}

@@ -1,0 +1,4 @@
+model,modality,train_samples,validation_samples,best_epoch,best_validation_score
+audio_cnn,audio,559,120,5,0.7916666666666666
+tapping_cnn,tapping,560,120,15,0.8058333333333334
+multimodal_cnn,multimodal,559,120,11,0.8277777777777777

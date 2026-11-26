@@ -1,0 +1,7 @@
+                 Model   Modality  Test_Samples  Accuracy  Precision  Sensitivity_Recall  Specificity  F1_Score  ROC_AUC  TN  FP  FN  TP
+             audio_cnn      audio           120  0.608333   0.561905            0.983333     0.233333  0.715152 0.761111  14  46   1  59
+           tapping_cnn    tapping           120  0.608333   0.809524            0.283333     0.933333  0.419753 0.751667  56   4  43  17
+        multimodal_cnn multimodal           120  0.675000   0.629630            0.850000     0.500000  0.723404 0.796111  30  30   9  51
+     audio_transformer      audio           120  0.591667   0.666667            0.366667     0.816667  0.473118 0.689722  49  11  38  22
+   tapping_transformer    tapping           120  0.608333   0.573034            0.850000     0.366667  0.684564 0.674722  22  38   9  51
+multimodal_transformer multimodal           120  0.508333   0.504274            0.983333     0.033333  0.666667 0.716389   2  58   1  59

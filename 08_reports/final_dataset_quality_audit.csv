@@ -1,0 +1,4 @@
+Split,Participants,Control,Parkinsons,Audio_Eligible,Tapping_Eligible,Multimodal_Eligible,Audio_Tensor_Shape,Tapping_Tensor_Shape
+train,560,280,280,559,560,559,"(560, 1, 64, 431)","(560, 3, 2000)"
+validation,120,60,60,120,120,120,"(120, 1, 64, 431)","(120, 3, 2000)"
+test,120,60,60,120,120,120,"(120, 1, 64, 431)","(120, 3, 2000)"

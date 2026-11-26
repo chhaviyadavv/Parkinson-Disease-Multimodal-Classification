@@ -1,0 +1,4 @@
+model,modality,train_samples,validation_samples,best_epoch,best_validation_score
+audio_transformer,audio,559,120,17,0.6972222222222222
+tapping_transformer,tapping,560,120,7,0.6208333333333333
+multimodal_transformer,multimodal,559,120,3,0.6222222222222222

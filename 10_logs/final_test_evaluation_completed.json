@@ -1,0 +1,14 @@
+{
+    "status": "completed",
+    "models_evaluated": [
+        "audio_cnn",
+        "tapping_cnn",
+        "multimodal_cnn",
+        "audio_transformer",
+        "tapping_transformer",
+        "multimodal_transformer"
+    ],
+    "test_evaluation_count": 6,
+    "threshold": 0.5,
+    "note": "Test set used only for final evaluation."
+}

@@ -1,0 +1,35 @@
+cell_number,stage,status,output_files,timestamp
+12,Dataset2 DL asset inspection,COMPLETED,dataset2_dl_asset_inventory.csv,2026-11-15T23:25:32.823614
+14,DL tensor and checkpoint inspection,COMPLETED,dataset2_dl_asset_inventory.csv,2026-11-15T23:40:24.370950
+15,Previous DL assets permanent backup,COMPLETED,93,2026-11-15T23:43:40.335478
+16,DL tensor validation,COMPLETED,tensor_cache_validation.csv; tensor_cache_validation_summary.csv,2026-11-15T23:47:00.574759
+17,Original audio source diagnostic,COMPLETED,cell17_audio_source_diagnostic.csv,2026-11-15T23:50:13.227929
+18,Corrected manifest and audio discovery,COMPLETED,master_manifest_corrected.csv; audio_discovery_audit.csv,2026-11-16T00:06:51.413808
+18,Corrected manifest V2,COMPLETED,master_manifest_corrected_v2.csv,2026-11-16T00:08:17.561172
+19,Fresh stratified participant split,COMPLETED,train_persons_v2.csv;validation_persons_v2.csv;test_persons_v2.csv;participant_split_summary.csv;participant_split_distribution.png,2026-11-16T00:11:20.932473
+20,Sample audio and tapping preprocessing,COMPLETED,cell20_sample_preprocessing.pt;cell20_sample_preprocessing.csv;cell20_sample_preprocessing.png,2026-11-16T00:14:27.503259
+22,Training preprocessing batch 000,COMPLETED,/content/drive/MyDrive/PD_Research_Project/02_features/tensor_cache_v2/train/chunk_000.pt; /content/drive/MyDrive/PD_Research_Project/08_reports/preprocessing_batches/train_chunk_000.csv,2026-11-16T00:22:21.325301
+22,Training preprocessing batch 000,COMPLETED,/content/drive/MyDrive/PD_Research_Project/02_features/tensor_cache_v2/train/chunk_000.pt; /content/drive/MyDrive/PD_Research_Project/08_reports/preprocessing_batches/train_chunk_000.csv,2026-11-16T02:12:52.770004
+23,Training preprocessing batch 000,COMPLETED,chunk_000.pt;train_chunk_000.csv,2026-11-16T02:12:53.862660
+23,Training preprocessing batch 001,COMPLETED,chunk_001.pt;train_chunk_001.csv,2026-11-16T02:15:17.449837
+23,Training preprocessing batch 002,COMPLETED,chunk_002.pt;train_chunk_002.csv,2026-11-16T02:17:08.786735
+23,Training preprocessing batch 003,COMPLETED,chunk_003.pt;train_chunk_003.csv,2026-11-16T02:18:53.398779
+23,Training preprocessing batch 004,COMPLETED,chunk_004.pt;train_chunk_004.csv,2026-11-16T02:20:46.568996
+23,Training preprocessing batch 005,COMPLETED,chunk_005.pt;train_chunk_005.csv,2026-11-16T02:22:34.679922
+23,Training preprocessing batch 006,COMPLETED,chunk_006.pt;train_chunk_006.csv,2026-11-16T02:24:23.939496
+23,Training preprocessing batch 007,COMPLETED,chunk_007.pt;train_chunk_007.csv,2026-11-16T02:26:35.131133
+23,Training preprocessing batch 008,COMPLETED,chunk_008.pt;train_chunk_008.csv,2026-11-16T02:28:29.056746
+23,Training preprocessing batch 009,COMPLETED,chunk_009.pt;train_chunk_009.csv,2026-11-16T02:30:19.676070
+23,Training preprocessing batch 010,COMPLETED,chunk_010.pt;train_chunk_010.csv,2026-11-16T02:32:15.646379
+23,Training preprocessing batch 011,COMPLETED,chunk_011.pt;train_chunk_011.csv,2026-11-16T02:34:06.168648
+23,Training preprocessing batch 012,COMPLETED,chunk_012.pt;train_chunk_012.csv,2026-11-16T02:36:06.309246
+23,Training preprocessing batch 013,COMPLETED,chunk_013.pt;train_chunk_013.csv,2026-11-16T02:38:00.347073
+23,Training preprocessing batch 014,COMPLETED,chunk_014.pt;train_chunk_014.csv,2026-11-16T02:39:53.004616
+23,Training preprocessing batch 015,COMPLETED,chunk_015.pt;train_chunk_015.csv,2026-11-16T02:41:41.031469
+23,Training preprocessing batch 016,COMPLETED,chunk_016.pt;train_chunk_016.csv,2026-11-16T02:43:32.818239
+23,Training preprocessing batch 017,COMPLETED,chunk_017.pt;train_chunk_017.csv,2026-11-16T02:45:21.994469
+23,Training preprocessing batch 018,COMPLETED,chunk_018.pt;train_chunk_018.csv,2026-11-16T02:47:13.637732
+23,Training preprocessing batch 019,COMPLETED,chunk_019.pt;train_chunk_019.csv,2026-11-16T02:49:03.101474
+23,Training preprocessing batch 020,COMPLETED,chunk_020.pt;train_chunk_020.csv,2026-11-16T02:50:54.075996
+23,Training preprocessing batch 021,COMPLETED,chunk_021.pt;train_chunk_021.csv,2026-11-16T02:52:43.707312
+23,Training preprocessing batch 022,COMPLETED,chunk_022.pt;train_chunk_022.csv,2026-11-16T02:53:28.489423

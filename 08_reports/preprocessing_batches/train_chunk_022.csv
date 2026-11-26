@@ -1,0 +1,11 @@
+healthCode,label,Audio_Valid,Tapping_Valid,Voice_Recordings_Expected,Voice_Recordings_Used,Tapping_Recordings_Expected,Tapping_Recordings_Used
+4a650fe2-15f0-416d-8493-c7dc50fe265c,1,True,True,4,4,4,4
+58a709ab-6799-47fb-9f49-e968e429e000,0,True,True,4,4,4,4
+63ffe552-8143-4380-815a-b42668d44ef2,1,True,True,4,4,4,4
+e0d06a33-7708-4284-9bc1-451edd720374,1,True,True,3,3,3,3
+dd067f25-336a-47f3-9122-08c31a1c0afe,1,True,True,4,4,4,4
+c7cdf9f7-0c93-4e13-a8fe-d4ad66404e25,1,True,True,4,4,4,4
+06a02bf7-a128-47d6-89fb-8666c149a200,0,True,True,4,4,4,4
+1bbb7d84-c087-4d84-a9ea-d8b4001cf399,0,True,True,3,3,4,4
+1bc4e225-7dd2-439a-8546-e66ebd98a4f0,0,True,True,4,4,4,4
+70c5820c-683b-4ff5-a08d-edf3468449fa,0,True,True,4,4,4,4

@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+     Control       0.93      0.23      0.37        60
+  Parkinsons       0.56      0.98      0.72        60
+
+    accuracy                           0.61       120
+   macro avg       0.75      0.61      0.54       120
+weighted avg       0.75      0.61      0.54       120

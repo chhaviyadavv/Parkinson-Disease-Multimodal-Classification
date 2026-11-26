@@ -1,0 +1,8 @@
+Check,Result
+Manifest voice directory exists,False
+Actual voice directory exists,True
+Original audio files found,4
+First file looks like M4A,True
+Direct FFmpeg decoding,True
+Old audio tensor absolute sum,0.0
+Old tapping tensor absolute sum,15116.774414
