@@ -1,0 +1,6 @@
+{
+    "dataset_root": "/content/drive/MyDrive/Untitled folder/mpower_multimodal_dataset2",
+    "raw_root": "/content/drive/MyDrive/Untitled folder/mpower_multimodal_dataset2/raw_data",
+    "metadata_dir": "/content/drive/MyDrive/Untitled folder/mpower_multimodal_dataset2/metadata",
+    "output_root": "/content/drive/MyDrive/PD_Research_Project"
+}

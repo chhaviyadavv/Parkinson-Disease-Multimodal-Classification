@@ -1,0 +1,17 @@
+{
+    "audio_sr": 22050,
+    "audio_seconds": 10,
+    "audio_shape": [
+        1,
+        64,
+        431
+    ],
+    "tapping_sr": 100,
+    "tapping_seconds": 20,
+    "tapping_shape": [
+        3,
+        2000
+    ],
+    "batch_size": 25,
+    "aggregation": "participant_level_mean"
+}
